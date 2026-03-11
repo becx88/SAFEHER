@@ -1,0 +1,146 @@
+State,District,Year,Harassment_Cases,Domestic_Violence_Cases,Kidnapping_Cases,Sexual_Assault_Cases,Rape_Cases,Total_Crimes,Weighted_Crime_Score,Risk_Percentage,Risk_Level,Patrolling_Alert
+Andhra Pradesh,Visakhapatnam,2020,3,5,5,4,0,17,61,11.0707804,Low,NO
+Andhra Pradesh,Visakhapatnam,2021,5,2,4,3,0,14,47,8.529945554,Low,NO
+Andhra Pradesh,Visakhapatnam,2022,2,1,2,3,0,8,30,5.444646098,Low,NO
+Andhra Pradesh,Visakhapatnam,2023,5,5,4,4,0,18,61,11.0707804,Low,NO
+Andhra Pradesh,Visakhapatnam,2024,3,1,3,7,0,14,56,10.16333938,Low,NO
+Bihar,Patna,2020,6,6,5,4,0,21,70,12.70417423,Low,NO
+Bihar,Patna,2021,4,7,2,9,0,22,82,14.88203267,Low,NO
+Bihar,Patna,2022,3,2,1,3,0,9,31,5.626134301,Low,NO
+Bihar,Patna,2023,6,4,4,4,0,18,60,10.8892922,Low,NO
+Bihar,Patna,2024,3,5,2,5,0,15,54,9.800362976,Low,NO
+Delhi,Delhi,2020,33,46,41,36,0,156,548,99.45553539,High,YES
+Delhi,Delhi,2021,34,41,35,44,0,154,551,100,High,YES
+Delhi,Delhi,2022,17,23,14,18,0,72,249,45.19056261,Medium,NO
+Delhi,Delhi,2023,19,16,28,25,0,88,323,58.62068966,Medium,NO
+Delhi,Delhi,2024,16,22,27,28,0,93,346,62.79491833,Medium,NO
+Gujarat,Ahmedabad,2020,11,21,13,14,0,59,207,37.56805808,Low,NO
+Gujarat,Ahmedabad,2021,7,15,14,15,0,51,190,34.48275862,Low,NO
+Gujarat,Ahmedabad,2022,11,7,3,12,0,33,115,20.87114338,Low,NO
+Gujarat,Ahmedabad,2023,20,11,9,7,0,47,144,26.13430127,Low,NO
+Gujarat,Ahmedabad,2024,7,14,3,3,0,27,83,15.06352087,Low,NO
+Gujarat,Rajkot,2020,1,2,1,1,0,5,17,3.085299456,Low,NO
+Gujarat,Rajkot,2021,1,2,2,2,0,7,26,4.718693285,Low,NO
+Gujarat,Rajkot,2022,1,1,2,0,0,4,13,2.359346642,Low,NO
+Gujarat,Rajkot,2023,2,2,3,1,0,8,27,4.900181488,Low,NO
+Gujarat,Rajkot,2024,2,0,1,1,0,4,13,2.359346642,Low,NO
+Gujarat,Surat,2020,4,10,7,9,0,30,111,20.14519056,Low,NO
+Gujarat,Surat,2021,10,9,4,10,0,33,113,20.50816697,Low,NO
+Gujarat,Surat,2022,5,4,4,4,0,17,58,10.52631579,Low,NO
+Gujarat,Surat,2023,7,7,3,9,0,26,92,16.6969147,Low,NO
+Gujarat,Surat,2024,6,4,6,5,0,21,73,13.24863884,Low,NO
+Haryana,Faridabad,2020,6,3,1,2,0,12,35,6.352087114,Low,NO
+Haryana,Faridabad,2021,1,4,2,1,0,8,27,4.900181488,Low,NO
+Haryana,Faridabad,2022,1,0,1,3,0,5,21,3.811252269,Low,NO
+Haryana,Faridabad,2023,3,3,2,2,0,10,33,5.989110708,Low,NO
+Haryana,Faridabad,2024,4,0,1,1,0,6,17,3.085299456,Low,NO
+Jammu & Kashmir,Srinagar,2020,2,0,3,1,0,6,21,3.811252269,Low,NO
+Jammu & Kashmir,Srinagar,2021,1,5,4,4,0,14,53,9.618874773,Low,NO
+Jammu & Kashmir,Srinagar,2022,0,0,1,0,0,1,4,0.725952813,Low,NO
+Jammu & Kashmir,Srinagar,2023,5,0,2,0,0,7,18,3.266787659,Low,NO
+Jammu & Kashmir,Srinagar,2024,0,1,1,1,0,3,12,2.177858439,Low,NO
+Karnataka,Bangalore,2020,37,24,27,11,0,99,309,56.07985481,Medium,NO
+Karnataka,Bangalore,2021,27,36,26,19,0,108,361,65.51724138,Medium,NO
+Karnataka,Bangalore,2022,15,11,12,13,0,51,176,31.94192377,Low,NO
+Karnataka,Bangalore,2023,22,21,17,24,0,84,295,53.53901996,Medium,NO
+Karnataka,Bangalore,2024,14,12,16,14,0,56,198,35.93466425,Low,NO
+Madhya Pradesh,Bhopal,2020,7,4,6,4,0,21,70,12.70417423,Low,NO
+Madhya Pradesh,Bhopal,2021,5,5,1,4,0,15,49,8.89292196,Low,NO
+Madhya Pradesh,Bhopal,2022,3,2,1,3,0,9,31,5.626134301,Low,NO
+Madhya Pradesh,Bhopal,2023,5,3,9,2,0,19,65,11.79673321,Low,NO
+Madhya Pradesh,Bhopal,2024,7,1,2,1,0,11,30,5.444646098,Low,NO
+Madhya Pradesh,Indore,2020,9,6,5,7,0,27,91,16.5154265,Low,NO
+Madhya Pradesh,Indore,2021,6,7,2,2,0,17,51,9.255898367,Low,NO
+Madhya Pradesh,Indore,2022,4,3,1,0,0,8,21,3.811252269,Low,NO
+Madhya Pradesh,Indore,2023,3,2,3,5,0,13,49,8.89292196,Low,NO
+Madhya Pradesh,Indore,2024,3,2,7,2,0,14,50,9.074410163,Low,NO
+Maharashtra,Kalyan,2020,2,3,4,4,0,13,49,8.89292196,Low,NO
+Maharashtra,Kalyan,2021,3,1,0,4,0,8,29,5.263157895,Low,NO
+Maharashtra,Kalyan,2022,1,2,1,0,0,4,12,2.177858439,Low,NO
+Maharashtra,Kalyan,2023,2,0,2,2,0,6,22,3.992740472,Low,NO
+Maharashtra,Kalyan,2024,2,1,1,1,0,5,16,2.903811252,Low,NO
+Maharashtra,Mumbai,2020,32,36,27,31,0,126,435,78.94736842,Medium,NO
+Maharashtra,Mumbai,2021,26,25,40,30,0,121,437,79.31034483,Medium,NO
+Maharashtra,Mumbai,2022,9,10,14,20,0,53,204,37.02359347,Low,NO
+Maharashtra,Mumbai,2023,34,30,30,26,0,120,408,74.04718693,Medium,NO
+Maharashtra,Mumbai,2024,16,13,13,18,0,60,213,38.6569873,Low,NO
+Maharashtra,Nagpur,2020,6,3,2,5,0,16,54,9.800362976,Low,NO
+Maharashtra,Nagpur,2021,14,5,4,6,0,29,89,16.15245009,Low,NO
+Maharashtra,Nagpur,2022,4,4,4,6,0,18,66,11.97822142,Low,NO
+Maharashtra,Nagpur,2023,8,11,5,4,0,28,89,16.15245009,Low,NO
+Maharashtra,Nagpur,2024,5,5,5,3,0,18,60,10.8892922,Low,NO
+Maharashtra,Nashik,2020,4,4,1,4,0,13,44,7.985480944,Low,NO
+Maharashtra,Nashik,2021,2,1,2,4,0,9,35,6.352087114,Low,NO
+Maharashtra,Nashik,2022,3,1,1,1,0,6,18,3.266787659,Low,NO
+Maharashtra,Nashik,2023,2,1,1,4,0,8,31,5.626134301,Low,NO
+Maharashtra,Nashik,2024,2,0,0,2,0,4,14,2.540834846,Low,NO
+Maharashtra,Pune,2020,18,8,8,15,0,49,167,30.30852995,Low,NO
+Maharashtra,Pune,2021,11,9,17,12,0,49,177,32.12341198,Low,NO
+Maharashtra,Pune,2022,8,6,8,4,0,26,86,15.60798548,Low,NO
+Maharashtra,Pune,2023,8,19,9,11,0,47,164,29.76406534,Low,NO
+Maharashtra,Pune,2024,9,11,10,5,0,35,116,21.05263158,Low,NO
+Maharashtra,Thane,2020,3,9,4,5,0,21,74,13.43012704,Low,NO
+Maharashtra,Thane,2021,4,4,8,5,0,21,77,13.97459165,Low,NO
+Maharashtra,Thane,2022,0,2,3,3,0,8,33,5.989110708,Low,NO
+Maharashtra,Thane,2023,3,2,4,2,0,11,38,6.896551724,Low,NO
+Maharashtra,Thane,2024,5,4,1,6,0,16,56,10.16333938,Low,NO
+Maharashtra,Vasai,2020,3,3,1,1,0,8,24,4.355716878,Low,NO
+Maharashtra,Vasai,2021,1,1,0,5,0,7,30,5.444646098,Low,NO
+Maharashtra,Vasai,2022,2,0,1,2,0,5,18,3.266787659,Low,NO
+Maharashtra,Vasai,2023,3,3,2,1,0,9,28,5.081669691,Low,NO
+Maharashtra,Vasai,2024,2,1,4,3,0,10,38,6.896551724,Low,NO
+Punjab,Ludhiana,2020,4,2,7,5,0,18,67,12.15970962,Low,NO
+Punjab,Ludhiana,2021,4,3,7,5,0,19,70,12.70417423,Low,NO
+Punjab,Ludhiana,2022,0,1,1,2,0,4,17,3.085299456,Low,NO
+Punjab,Ludhiana,2023,6,3,3,6,0,18,63,11.43375681,Low,NO
+Punjab,Ludhiana,2024,3,4,7,5,0,19,71,12.88566243,Low,NO
+Rajasthan,Jaipur,2020,6,9,15,10,0,40,149,27.04174229,Low,NO
+Rajasthan,Jaipur,2021,10,9,12,17,0,48,180,32.66787659,Low,NO
+Rajasthan,Jaipur,2022,7,3,3,10,0,23,85,15.42649728,Low,NO
+Rajasthan,Jaipur,2023,8,9,4,4,0,25,79,14.33756806,Low,NO
+Rajasthan,Jaipur,2024,3,8,5,5,0,21,75,13.61161525,Low,NO
+Tamil Nadu,Chennai,2020,12,11,13,14,0,50,179,32.48638838,Low,NO
+Tamil Nadu,Chennai,2021,8,11,20,19,0,58,224,40.65335753,Medium,NO
+Tamil Nadu,Chennai,2022,4,10,5,10,0,29,108,19.60072595,Low,NO
+Tamil Nadu,Chennai,2023,12,10,20,16,0,58,214,38.8384755,Low,NO
+Tamil Nadu,Chennai,2024,10,9,7,12,0,38,135,24.50090744,Low,NO
+Telangana,Hyderabad,2020,22,19,16,19,0,76,260,47.18693285,Medium,NO
+Telangana,Hyderabad,2021,18,20,14,21,0,73,257,46.64246824,Medium,NO
+Telangana,Hyderabad,2022,11,6,12,7,0,36,123,22.323049,Low,NO
+Telangana,Hyderabad,2023,13,19,12,15,0,59,206,37.38656987,Low,NO
+Telangana,Hyderabad,2024,11,10,11,6,0,38,126,22.86751361,Low,NO
+Uttar Pradesh,Agra,2020,10,5,7,3,0,25,78,14.15607985,Low,NO
+Uttar Pradesh,Agra,2021,6,8,4,3,0,21,67,12.15970962,Low,NO
+Uttar Pradesh,Agra,2022,4,4,1,2,0,11,34,6.170598911,Low,NO
+Uttar Pradesh,Agra,2023,8,7,7,6,0,28,95,17.24137931,Low,NO
+Uttar Pradesh,Agra,2024,5,4,5,1,0,15,47,8.529945554,Low,NO
+Uttar Pradesh,Ghaziabad,2020,7,4,11,4,0,26,90,16.33393829,Low,NO
+Uttar Pradesh,Ghaziabad,2021,0,11,3,4,0,18,65,11.79673321,Low,NO
+Uttar Pradesh,Ghaziabad,2022,2,3,4,3,0,12,44,7.985480944,Low,NO
+Uttar Pradesh,Ghaziabad,2023,5,3,3,6,0,17,61,11.0707804,Low,NO
+Uttar Pradesh,Ghaziabad,2024,1,3,2,4,0,10,39,7.078039927,Low,NO
+Uttar Pradesh,Kanpur,2020,6,8,9,9,0,32,117,21.23411978,Low,NO
+Uttar Pradesh,Kanpur,2021,6,6,11,5,0,28,99,17.96733212,Low,NO
+Uttar Pradesh,Kanpur,2022,5,4,6,4,0,19,66,11.97822142,Low,NO
+Uttar Pradesh,Kanpur,2023,6,6,4,8,0,24,86,15.60798548,Low,NO
+Uttar Pradesh,Kanpur,2024,5,2,5,3,0,15,51,9.255898367,Low,NO
+Uttar Pradesh,Lucknow,2020,16,10,10,8,0,44,142,25.77132486,Low,NO
+Uttar Pradesh,Lucknow,2021,14,7,14,5,0,40,130,23.59346642,Low,NO
+Uttar Pradesh,Lucknow,2022,6,2,3,6,0,17,60,10.8892922,Low,NO
+Uttar Pradesh,Lucknow,2023,6,11,9,12,0,38,141,25.58983666,Low,NO
+Uttar Pradesh,Lucknow,2024,2,6,1,6,0,15,56,10.16333938,Low,NO
+Uttar Pradesh,Meerut,2020,2,5,5,3,0,15,54,9.800362976,Low,NO
+Uttar Pradesh,Meerut,2021,2,1,2,4,0,9,35,6.352087114,Low,NO
+Uttar Pradesh,Meerut,2022,0,0,1,4,0,5,24,4.355716878,Low,NO
+Uttar Pradesh,Meerut,2023,4,7,3,1,0,15,46,8.34845735,Low,NO
+Uttar Pradesh,Meerut,2024,2,2,4,0,0,8,26,4.718693285,Low,NO
+Uttar Pradesh,Varanasi,2020,2,4,2,2,0,10,34,6.170598911,Low,NO
+Uttar Pradesh,Varanasi,2021,3,3,2,0,0,8,23,4.174228675,Low,NO
+Uttar Pradesh,Varanasi,2022,1,1,3,0,0,5,17,3.085299456,Low,NO
+Uttar Pradesh,Varanasi,2023,1,0,1,2,0,4,16,2.903811252,Low,NO
+Uttar Pradesh,Varanasi,2024,0,2,3,1,0,6,23,4.174228675,Low,NO
+West Bengal,Kolkata,2020,18,16,13,18,0,65,226,41.01633394,Medium,NO
+West Bengal,Kolkata,2021,22,15,13,14,0,64,211,38.29401089,Low,NO
+West Bengal,Kolkata,2022,8,17,15,13,0,53,192,34.84573503,Low,NO
+West Bengal,Kolkata,2023,14,16,13,15,0,58,203,36.84210526,Low,NO
+West Bengal,Kolkata,2024,10,11,14,12,0,47,169,30.67150635,Low,NO
